@@ -1,0 +1,54 @@
+// import React,{useState} from 'react'
+// function Login(){
+//     const [user,setUser]=useState("");
+//     const [password,setPassword]=useState("");
+//     const [userErr,setUserErr]=useState(false);
+//     const [passErr,setPassErr]=useState(false);
+//     function loginHandle(e)
+//     {
+//         alert("hello")
+//         e.preventDefault()
+//     }
+//      function userHandler(e)
+//     {
+//        let item= e.target.value;
+//        if(item.length<3)
+//        {
+//            setUserErr(true)
+//        }
+//        else 
+//        {
+//         setUserErr(false)
+//        }
+//        setUser(item)
+//     }
+
+//        function passwordHandler(e)
+//     {
+//        let item= e.target.value;
+//        if(item.length<3)
+//        {
+//            setPassErr(true)
+//        }
+//        else 
+//        {
+//         setPassErr(false)
+//        }
+//        setPassword(item)
+        
+//     }
+    
+//     return(
+//         <div>
+//             <h1>Login</h1>
+//             <form onSubmit={loginHandle}>
+//             <input type="text" placeholder='Enter User ID' onChange={userHandler} />{userErr?<span>user not valid</span>:""}
+//             <br /> <br />
+//             <input type="text" placeholder='Enter User password'onChange={passwordHandler}  />{passErr?<span>password not valid</span>:""}
+//             <br /> <br />
+//             <button type="submit">Login</button>
+//             </form>
+//         </div>
+//     )
+// }
+// export default Login;
